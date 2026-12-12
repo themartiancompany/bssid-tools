@@ -40,7 +40,14 @@ tools.
 
 ## Documentation
 
-Manuals are in the `man` directory.
+Manuals sources are in the
+[`man`](
+  https://github.com/themartiancompany/bssid-tools-man)
+directory.
+Manuals can be browser in HTML on the submodule's
+[Github pages](
+  https://themartiancompany.github.io/bssid-tools-man).
+
 
 ## License
 
