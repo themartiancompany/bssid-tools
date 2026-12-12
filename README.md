@@ -47,7 +47,8 @@ directory.
 Manuals can be browser in HTML on the submodule's
 [Github pages](
   https://themartiancompany.github.io/bssid-tools-man).
-
+We suggest browsing the HTML manual pages
+using the Dillo web browser.
 
 ## License
 
